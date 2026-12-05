@@ -1,0 +1,19 @@
+{
+  "cell_accuracy": 0.9968,
+  "obstacle_precision": 0.9955479452054794,
+  "obstacle_recall": 0.9938461538461538,
+  "obstacle_f1": 0.9946963216424294,
+  "obstacle_class_accuracy": 0.9825641025641025,
+  "recall_free": 0.9992386530014641,
+  "recall_car": 0.9966044142614601,
+  "recall_pedestrian": 0.9647058823529412,
+  "recall_cone": 0.8646288209606987,
+  "train_config": {
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "batch_size": 8,
+    "steps": 3000,
+    "eval_scenes": 200,
+    "seed": 0
+  }
+}
